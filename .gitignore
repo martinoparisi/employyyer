@@ -1,0 +1,14 @@
+*.xcodeproj
+Secrets.xcconfig
+*/Info.plist
+*.entitlements
+.DS_Store
+build/
+DerivedData/
+server/.env
+server/data/
+*.ipa
+*.xcarchive
+*.xcuserstate
+xcuserdata/
+.env
